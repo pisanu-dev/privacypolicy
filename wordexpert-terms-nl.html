@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word Expert — Gebruiksvoorwaarden</title>
+<style>
+  /* Light is the default. The app appends ?theme=light|dark so the page follows the theme
+     chosen inside the app; without the parameter it follows the system setting. */
+  :root, :root[data-theme="light"] { color-scheme: light; --fg:#201b17; --muted:#4f453e; --bg:#ffffff; --card:#fff8f5; --accent:#8d4e00; --line:#f0e0d6; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { color-scheme: dark; --fg:#ece0da; --muted:#d3c4bc; --bg:#171412; --card:#1e1b19; --accent:#ffb74d; --line:#4f453e; }
+  }
+  :root[data-theme="dark"] { color-scheme: dark; --fg:#ece0da; --muted:#d3c4bc; --bg:#171412; --card:#1e1b19; --accent:#ffb74d; --line:#4f453e; }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:24px 16px 64px; background:var(--bg); color:var(--fg);
+         font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Thai",sans-serif;
+         line-height:1.65; font-size:16px; }
+  main { max-width:760px; margin:0 auto; }
+  h1 { font-size:1.6rem; margin:0 0 4px; }
+  h2 { font-size:1.15rem; margin:32px 0 8px; color:var(--accent); }
+  ul { padding-left:20px; }
+  li { margin:6px 0; }
+  a { color:var(--accent); }
+  .meta { color:var(--muted); font-size:0.9rem; margin:0 0 24px; }
+  .langs { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 24px; }
+  .langs a { display:inline-block; padding:4px 12px; border:1px solid var(--line); border-radius:999px;
+             text-decoration:none; font-size:0.85rem; }
+  .langs a[aria-current="page"] { background:var(--card); border-color:var(--accent); font-weight:600; }
+  .card { background:var(--card); border-radius:12px; padding:12px 16px; margin:16px 0; }
+  footer { margin-top:48px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:0.85rem; }
+</style>
+<script>
+  (function () {
+    var m = location.search.match(/[?&]theme=(light|dark)/);
+    if (m) document.documentElement.setAttribute('data-theme', m[1]);
+  })();
+</script>
+</head>
+<body>
+<main>
+
+<nav class="langs">
+  <a href="wordexpert-terms.html">English</a>
+  <a href="wordexpert-terms-th.html">ไทย</a>
+  <a href="wordexpert-terms-fr.html">Français</a>
+  <a href="wordexpert-terms-es.html">Español</a>
+  <a href="wordexpert-terms-nl.html" aria-current="page">Nederlands</a>
+</nav>
+
+<h1>Word Expert — Gebruiksvoorwaarden</h1>
+<p class="meta">Ingangsdatum: 11 juli 2026 · Ontwikkelaar: Pisanu · Contact: <a href="mailto:dev.pisanu@gmail.com">dev.pisanu@gmail.com</a></p>
+
+<div class="card">
+  <p><strong>Kort samengevat:</strong> Word Expert is een hulpmiddel om woorden te zoeken en te studeren. Gebruik het voor jezelf, kopieer de woordenlijsten er niet uit, en onthoud dat de app niet gelieerd is aan SCRABBLE of welk ander woordspel dan ook.</p>
+</div>
+
+<h2>1. Aanvaarding van deze voorwaarden</h2>
+<p>Door Word Expert ("de app") te installeren of te gebruiken ga je akkoord met deze gebruiksvoorwaarden. Ga je er niet mee akkoord, gebruik de app dan niet. Deze voorwaarden gelden tussen jou en de ontwikkelaar, Pisanu ("wij", "ons").</p>
+
+<h2>2. Toegang</h2>
+<p>Je moet minstens 13 jaar oud zijn om de app te gebruiken. Als je nog niet meerderjarig bent in het land waar je woont, mag je de app alleen gebruiken met toestemming van een ouder of voogd.</p>
+
+<h2>3. Licentie en aanvaardbaar gebruik</h2>
+<p>Wij verlenen je een persoonlijke, niet-exclusieve, niet-overdraagbare en herroepbare licentie om de app te gebruiken op toestellen die je bezit of beheert, voor je eigen niet-commerciële gebruik.</p>
+<p>Je gaat ermee akkoord om niet:</p>
+<ul>
+  <li>de woordenlijsten, definities of andere inhoud van de app te kopiëren, te extraheren, opnieuw te publiceren, te verkopen of te verspreiden;</li>
+  <li>de app te reverse-engineeren, te decompileren of te disassembleren, behalve waar dat recht wettelijk niet kan worden uitgesloten;</li>
+  <li>de diensten van de app geautomatiseerd, via scraping of anderszins in bulk te benaderen, of de normale werking ervan te verstoren;</li>
+  <li>vermeldingen van auteursrecht, handelsmerken of andere kennisgevingen in de app te verwijderen of onleesbaar te maken;</li>
+  <li>de app te gebruiken om vals te spelen in een spel of wedstrijd waar dat tegen de regels van dat spel ingaat.</li>
+</ul>
+<p>Je bent zelf verantwoordelijk voor de manier waarop je de resultaten van de app gebruikt.</p>
+
+<h2>4. Woordenlijsten, definities en handelsmerken</h2>
+<ul>
+  <li>De woordenlijsten in de app (zoals CSW, NWL, NSWL, SOWPODS, TWL, YAWL, ODS, FISE en SWL) blijven eigendom van hun respectieve eigenaren en worden uitsluitend ter referentie en studie aangeboden.</li>
+  <li>Definities worden geleverd door een externe dienst en vereisen een internetverbinding. Ze kunnen onvolledig of verouderd zijn, of niet beschikbaar.</li>
+  <li>SCRABBLE, WordFeud en Words With Friends zijn handelsmerken van hun respectieve eigenaren. Word Expert is een onafhankelijk hulpmiddel en is niet gelieerd aan, goedgekeurd door of gesponsord door een van hen, noch door enige toernooi- of woordenboekautoriteit.</li>
+  <li>De app is geen officiële bron voor toernooispel. Controleer een woord altijd in het officiële woordenboek van jouw toernooi.</li>
+</ul>
+
+<h2>5. Gratis versie, advertenties en Pro</h2>
+<ul>
+  <li>De gratis versie wordt gefinancierd door advertenties en beperkt de woordlengte en het aantal jokers in een zoekopdracht.</li>
+  <li>Je kunt de Pro-functies tijdelijk (24 uur) ontgrendelen door een beloningsvideo te bekijken. Deze ontgrendeling is een extraatje, verloopt automatisch en kan op elk moment worden ingetrokken of gewijzigd. Ze heeft geen geldwaarde en is niet restitueerbaar.</li>
+  <li>Pro kan permanent worden gekocht als in-app-product via Google Play. De aankoop verwijdert advertenties en ontgrendelt elke functie, en kan op je toestellen worden hersteld met hetzelfde Google-account.</li>
+  <li>Alle betalingen, belastingen, opzeggingen en terugbetalingen worden afgehandeld door Google Play onder zijn eigen voorwaarden. Wij kunnen geen terugbetalingen rechtstreeks verwerken.</li>
+  <li>Advertenties worden geleverd door externe netwerken; wij hebben geen controle over de inhoud van individuele advertenties en zijn daar niet verantwoordelijk voor.</li>
+</ul>
+
+<h2>6. Beschikbaarheid en wijzigingen</h2>
+<p>De app en de bijbehorende onlinediensten (definities, configuratie, betalingen, advertenties) worden aangeboden op basis van beschikbaarheid ("as available"). Wij kunnen functies — waaronder de definitiedienst of een woordenlijst — op elk moment toevoegen, wijzigen, opschorten of stopzetten, en kunnen de ondersteuning voor oudere app-versies beëindigen.</p>
+
+<h2>7. Uitsluiting van garanties</h2>
+<p>De app wordt aangeboden "zoals ze is" en "zoals beschikbaar", zonder enige garantie, uitdrukkelijk of impliciet, met inbegrip van garanties van verkoopbaarheid, geschiktheid voor een bepaald doel, juistheid of niet-inbreuk. Wij garanderen niet dat de app foutloos of ononderbroken werkt, of dat een woord, score of definitie die ze toont juist is of door een spel of toernooi wordt aanvaard.</p>
+
+<h2>8. Beperking van aansprakelijkheid</h2>
+<p>Voor zover wettelijk toegestaan zijn wij niet aansprakelijk voor indirecte, incidentele, bijzondere, gevolg- of punitieve schade, noch voor verlies van gegevens, winst of kansen die voortvloeit uit je gebruik van de app. Waar aansprakelijkheid niet kan worden uitgesloten, is deze beperkt tot het bedrag dat je in de twaalf maanden vóór de claim voor de app hebt betaald. Niets in deze voorwaarden beperkt de rechten die je als consument hebt en die wettelijk niet kunnen worden uitgesloten.</p>
+
+<h2>9. Beëindiging</h2>
+<p>Je kunt het gebruik van de app op elk moment stoppen door hem te verwijderen. Wij kunnen je licentie opschorten of beëindigen als je deze voorwaarden wezenlijk schendt. De artikelen 4, 7, 8 en 10 blijven na beëindiging van kracht.</p>
+
+<h2>10. Toepasselijk recht</h2>
+<p>Op deze voorwaarden is het recht van het Koninkrijk Thailand van toepassing, zonder rekening te houden met regels van conflictenrecht. Dit ontneemt je niet de bescherming van de dwingende consumentenwetgeving van je land van verblijf.</p>
+
+<h2>11. Wijzigingen in deze voorwaarden</h2>
+<p>Bijgewerkte voorwaarden worden met een nieuwe ingangsdatum op deze pagina gepubliceerd. Als je de app na een update blijft gebruiken, aanvaard je de herziene voorwaarden.</p>
+
+<h2>12. Contact</h2>
+<p><a href="mailto:dev.pisanu@gmail.com">dev.pisanu@gmail.com</a></p>
+
+<footer>
+  <p>© 2026 Pisanu. Alle rechten voorbehouden. · <a href="wordexpert-privacy-nl.html">Privacybeleid</a></p>
+</footer>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word Expert — Privacybeleid</title>
+<style>
+  /* Light is the default. The app appends ?theme=light|dark so the page follows the theme
+     chosen inside the app; without the parameter it follows the system setting. */
+  :root, :root[data-theme="light"] { color-scheme: light; --fg:#201b17; --muted:#4f453e; --bg:#ffffff; --card:#fff8f5; --accent:#8d4e00; --line:#f0e0d6; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { color-scheme: dark; --fg:#ece0da; --muted:#d3c4bc; --bg:#171412; --card:#1e1b19; --accent:#ffb74d; --line:#4f453e; }
+  }
+  :root[data-theme="dark"] { color-scheme: dark; --fg:#ece0da; --muted:#d3c4bc; --bg:#171412; --card:#1e1b19; --accent:#ffb74d; --line:#4f453e; }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:24px 16px 64px; background:var(--bg); color:var(--fg);
+         font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Thai",sans-serif;
+         line-height:1.65; font-size:16px; }
+  main { max-width:760px; margin:0 auto; }
+  h1 { font-size:1.6rem; margin:0 0 4px; }
+  h2 { font-size:1.15rem; margin:32px 0 8px; color:var(--accent); }
+  p, li { color:var(--fg); }
+  ul { padding-left:20px; }
+  li { margin:6px 0; }
+  a { color:var(--accent); }
+  .meta { color:var(--muted); font-size:0.9rem; margin:0 0 24px; }
+  .langs { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 24px; }
+  .langs a { display:inline-block; padding:4px 12px; border:1px solid var(--line); border-radius:999px;
+             text-decoration:none; font-size:0.85rem; }
+  .langs a[aria-current="page"] { background:var(--card); border-color:var(--accent); font-weight:600; }
+  .card { background:var(--card); border-radius:12px; padding:12px 16px; margin:16px 0; }
+  table { border-collapse:collapse; width:100%; margin:12px 0; font-size:0.92rem; }
+  th, td { text-align:left; vertical-align:top; padding:8px 10px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; }
+  footer { margin-top:48px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:0.85rem; }
+</style>
+<script>
+  (function () {
+    var m = location.search.match(/[?&]theme=(light|dark)/);
+    if (m) document.documentElement.setAttribute('data-theme', m[1]);
+  })();
+</script>
+</head>
+<body>
+<main>
+
+<nav class="langs">
+  <a href="wordexpert-privacy.html">English</a>
+  <a href="wordexpert-privacy-th.html">ไทย</a>
+  <a href="wordexpert-privacy-fr.html">Français</a>
+  <a href="wordexpert-privacy-es.html">Español</a>
+  <a href="wordexpert-privacy-nl.html" aria-current="page">Nederlands</a>
+</nav>
+
+<h1>Word Expert — Privacybeleid</h1>
+<p class="meta">Ingangsdatum: 11 juli 2026 · Ontwikkelaar: Pisanu · Contact: <a href="mailto:dev.pisanu@gmail.com">dev.pisanu@gmail.com</a></p>
+
+<div class="card">
+  <p><strong>Kort samengevat:</strong> Word Expert heeft geen gebruikersaccounts en vraagt nooit om je naam, e-mailadres, telefoonnummer of locatie. Je instellingen, favorieten en zoekopdrachten blijven op je toestel. De app stuurt wel het woord dat je opzoekt naar een definitiedienst, stuurt crash- en gebruiksgegevens naar Firebase en toont — alleen in de gratis versie — advertenties die gebruikmaken van je advertentie-ID.</p>
+</div>
+
+<h2>1. Informatie die op je toestel wordt bewaard</h2>
+<p>Het volgende wordt opgeslagen in de privéopslag van de app en wordt door ons nooit geüpload:</p>
+<ul>
+  <li>App-instellingen: taal van de interface, thema, scoretype, gekozen woordenboek, standaardzoekmodus, weergave- en woordlengteopties.</li>
+  <li>Je bewaarde favoriete zoekopdrachten en hun eigen namen.</li>
+  <li>De vervaltijd van een Pro-ontgrendeling die je hebt verdiend door een beloningsvideo te bekijken, en de aankoopstatus van Pro.</li>
+</ul>
+<p>Als je de app verwijdert of de gegevens ervan wist in de Android-instellingen, wordt dit allemaal verwijderd.</p>
+
+<h2>2. Informatie die naar diensten van derden wordt gestuurd</h2>
+<table>
+  <tr><th>Dienst</th><th>Wat wordt verstuurd</th><th>Waarom</th></tr>
+  <tr>
+    <td>Definitiedienst (gehost op Supabase)</td>
+    <td>Het woord waarop je hebt getikt en de taal van het woordenboek. Geen identificator die het verzoek aan jou koppelt.</td>
+    <td>Om de definitie van dat woord terug te geven.</td>
+  </tr>
+  <tr>
+    <td>Firebase Crashlytics</td>
+    <td>Crashrapporten: toestelmodel, versie van het besturingssysteem, app-versie, een willekeurige installatie-identificator en de technische staat van de app op het moment van de crash.</td>
+    <td>Om crashes op te sporen en te verhelpen.</td>
+  </tr>
+  <tr>
+    <td>Firebase Analytics</td>
+    <td>Anonieme, geaggregeerde gebruiksgebeurtenissen (bijvoorbeeld dat er een beloningsvideo is aangevraagd), plus de standaardinformatie over toestel en app die Google verzamelt.</td>
+    <td>Om te begrijpen welke functies worden gebruikt en hoe de app presteert.</td>
+  </tr>
+  <tr>
+    <td>Firebase Remote Config</td>
+    <td>App-versie en een willekeurige installatie-identificator.</td>
+    <td>Om configuratiewaarden aan de app te leveren zonder een update.</td>
+  </tr>
+  <tr>
+    <td>Advertenties: AppLovin MAX en Amazon Publisher Services (<strong>alleen gratis versie</strong>)</td>
+    <td>Advertentie-ID (AAID), IP-adres, informatie over toestel en besturingssysteem, globale locatie afgeleid van het IP-adres, en hoe je met een advertentie omgaat.</td>
+    <td>Om de advertenties te kiezen, te tonen en te meten die de gratis versie financieren.</td>
+  </tr>
+  <tr>
+    <td>Google Play Billing</td>
+    <td>De aankoopstatus van het in-app-product Pro.</td>
+    <td>Om Pro te ontgrendelen en te herstellen op een nieuw toestel. De betaling wordt volledig door Google afgehandeld; de app ziet je kaart- of betaalgegevens nooit.</td>
+  </tr>
+</table>
+
+<h2>3. Advertenties en jouw keuzes</h2>
+<ul>
+  <li><strong>Door Pro te kopen verdwijnen alle advertenties</strong> en worden de advertentie-SDK's niet meer gebruikt.</li>
+  <li>Als je je in de EER, het Verenigd Koninkrijk of Zwitserland bevindt, wordt er een toestemmingsscherm van het gecertificeerde toestemmingsplatform van AppLovin getoond voordat er gepersonaliseerde advertenties worden gebruikt, en jouw keuze wordt gerespecteerd. Je kunt die later wijzigen via het toestemmingsscherm dat de advertentie-SDK toont.</li>
+  <li>Inwoners van Californië kunnen hun recht "Do Not Sell or Share My Personal Information" uitoefenen via hetzelfde toestemmingsscherm.</li>
+  <li>Op elk toestel kun je advertentietracking beperken of je advertentie-ID opnieuw instellen via <em>Android-instellingen → Privacy → Advertenties</em>.</li>
+</ul>
+
+<h2>4. Machtigingen</h2>
+<p>De app vraagt <strong>alleen om internettoegang</strong>. Er wordt geen toegang gevraagd tot je locatie, contacten, camera, microfoon, foto's of bestanden.</p>
+
+<h2>5. Kinderen</h2>
+<p>Word Expert is niet gericht op kinderen jonger dan 13 jaar en wij verzamelen niet bewust persoonlijke gegevens van hen. Als je denkt dat een kind persoonlijke gegevens via de app heeft verstrekt, neem dan contact met ons op, dan verwijderen we die.</p>
+
+<h2>6. Bewaring, beveiliging en verwijdering</h2>
+<p>Wij beheren geen gebruikersdatabase, dus er is geen persoonlijk profiel van je om te verwijderen. Diagnostische gegevens die Firebase bewaart, worden bewaard volgens de bewaarinstellingen van Google (crashgegevens tot 90 dagen, analytics-gebeurtenissen tot 14 maanden). Gegevens onderweg worden beschermd met HTTPS. Om alles wat met de app te maken heeft aan jouw kant te verwijderen, verwijder je de app of wis je de gegevens ervan.</p>
+
+<h2>7. Beleid van derden</h2>
+<ul>
+  <li><a href="https://firebase.google.com/support/privacy">Firebase (Google) Privacy &amp; Security</a></li>
+  <li><a href="https://policies.google.com/privacy">Google Privacybeleid</a> (Play Billing, advertentie-ID)</li>
+  <li><a href="https://www.applovin.com/privacy/">AppLovin Privacy Policy</a></li>
+  <li><a href="https://aps.amazon.com/aps/privacy-policy/">Amazon Publisher Services Privacy Notice</a></li>
+  <li><a href="https://supabase.com/privacy">Supabase Privacy Policy</a></li>
+</ul>
+
+<h2>8. Jouw rechten</h2>
+<p>Afhankelijk van waar je woont, heb je mogelijk het recht om je gegevens in te zien, te corrigeren, te verwijderen of de verwerking ervan te beperken, en om je toestemming voor gepersonaliseerde advertenties in te trekken. Omdat wij geen accountgegevens bewaren, worden de meeste verzoeken afgehandeld door de hierboven genoemde derden, maar je kunt ons altijd schrijven op <a href="mailto:dev.pisanu@gmail.com">dev.pisanu@gmail.com</a> en dan helpen we je verder.</p>
+
+<h2>9. Wijzigingen in dit beleid</h2>
+<p>Als dit beleid wijzigt, wordt de nieuwe versie met een nieuwe ingangsdatum op deze pagina gepubliceerd. Belangrijke wijzigingen worden aangekondigd in de release-opmerkingen van de app.</p>
+
+<h2>10. Contact</h2>
+<p>Vragen over dit beleid: <a href="mailto:dev.pisanu@gmail.com">dev.pisanu@gmail.com</a></p>
+
+<footer>
+  <p>SCRABBLE, WordFeud en Words With Friends zijn handelsmerken van hun respectieve eigenaren. Word Expert is niet gelieerd aan, goedgekeurd door of gesponsord door een van hen.</p>
+  <p>© 2026 Pisanu. Alle rechten voorbehouden. · <a href="wordexpert-terms-nl.html">Gebruiksvoorwaarden</a></p>
+</footer>
+
+</main>
+</body>
+</html>
