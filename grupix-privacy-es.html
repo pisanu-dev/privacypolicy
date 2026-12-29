@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Grupix — Política de privacidad</title>
+<style>
+  :root, :root[data-theme="light"] { color-scheme: light; --fg:#2d1b4e; --muted:#5a4778; --bg:#fff5e0; --card:#ffffff; --accent:#5b34d6; --line:#ecd5a6; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --fg:#f2ebff; --muted:#c3b5dc; --bg:#1c1230; --card:#291c44; --accent:#b9a5ff; --line:#453264; } }
+  :root[data-theme="dark"] { color-scheme: dark; --fg:#f2ebff; --muted:#c3b5dc; --bg:#1c1230; --card:#291c44; --accent:#b9a5ff; --line:#453264; }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:24px 16px 64px; background:var(--bg); color:var(--fg); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Thai",sans-serif; }
+  main { max-width:760px; margin:0 auto; }
+  h1 { font-size:1.6rem; line-height:1.25; margin:0 0 4px; } h2 { font-size:1.15rem; margin:32px 0 8px; color:var(--accent); }
+  ul { padding-left:20px; } li { margin:6px 0; } a { color:var(--accent); overflow-wrap:anywhere; }
+  .meta { color:var(--muted); font-size:.9rem; margin:0 0 24px; }
+  .langs { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 24px; }
+  .langs a { padding:9px 14px; border:1px solid var(--line); border-radius:999px; text-decoration:none; font-size:.9rem; }
+  .langs a[aria-current] { background:var(--card); border-color:var(--accent); font-weight:600; }
+  .card { background:var(--card); border-radius:16px; padding:6px 18px; margin:16px 0; }
+  .draft { background:#b3261e; color:#fff; border-radius:12px; padding:10px 16px; margin:0 0 20px; font-weight:600; }
+  .svc { background:var(--card); border-radius:16px; padding:12px 18px; margin:10px 0; } .svc b { display:block; } .svc p { margin:4px 0; }
+  footer { margin-top:48px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:.85rem; }
+</style>
+<script>
+  (function () { var m = location.search.match(/[?&]theme=(light|dark)/); if (m) document.documentElement.setAttribute('data-theme', m[1]); })();
+</script>
+</head>
+<body>
+<main>
+<nav class="langs"><a href="grupix-privacy.html" lang="en">English</a><a href="grupix-privacy-th.html" lang="th">ไทย</a><a href="grupix-privacy-es.html" aria-current="page" lang="es">Español</a><a href="grupix-privacy-fr.html" lang="fr">Français</a></nav>
+<h1>Grupix — Política de privacidad</h1>
+<p class="meta">En vigor desde el 30 de diciembre de 2026 · Desarrollador: Pisanu, Tailandia · <a href="mailto:dev.pisanu@gmail.com">dev.pisanu@gmail.com</a></p>
+<div class="card"><p><strong>En resumen:</strong> Grupix no tiene cuentas y nunca pide tu nombre, tu correo ni tu ubicación. Tus partidas se quedan en tu dispositivo. La app envía eventos de uso a Firebase, descarga los retos diarios y solo muestra un anuncio cuando eliges verlo. Sus socios publicitarios reciben datos del dispositivo para tener un anuncio listo. En Europa te preguntamos antes.</p></div>
+
+<h2>1. Información guardada en tu dispositivo</h2>
+<p>La app guarda estos datos en su almacenamiento privado. Nosotros no los recibimos:</p>
+<ul><li>tus partidas, estrellas, rachas, estadísticas y ayudas;</li><li>tus ajustes: idiomas, sonido, recordatorio y opciones de privacidad;</li><li>los retos ya descargados.</li></ul>
+<p>Si tienes activada la copia de seguridad en los ajustes de Android, Google puede incluir estos datos en la copia de tu dispositivo. Al desinstalar la app o borrar sus datos, se eliminan del dispositivo.</p>
+<h2>2. Información enviada a servicios</h2>
+<div class="svc"><b>Firebase Analytics (Google)</b><p>Eventos de uso, como empezar o terminar un reto, estrellas, pistas e idiomas elegidos, con un identificador aleatorio de esta instalación e información básica del dispositivo, la app y el país. No enviamos las palabras con las que juegas ni el ID de publicidad.</p><p>Motivo: saber qué retos son demasiado fáciles o difíciles y si los jugadores vuelven.</p></div><div class="svc"><b>Descarga de retos (Supabase)</b><p>Tu dirección IP, información técnica básica de la solicitud y el idioma y la fecha del reto. Nada sobre ti ni sobre tus partidas.</p><p>Motivo: entregar los retos diarios. Supabase guarda registros técnicos de las solicitudes durante poco tiempo. Solo los usamos para encontrar fallos, no para identificarte.</p></div><div class="svc"><b>Anuncios (AppLovin MAX y sus socios publicitarios, como InMobi y Amazon)</b><p>ID de publicidad, dirección IP, ubicación aproximada obtenida de ella, información del dispositivo y lo que haces con un anuncio.</p><p>Motivo: ofrecerte un anuncio que puedes ver a cambio de una ayuda y medir su rendimiento. El anuncio se prepara mientras la app está abierta, así que estos servicios reciben estos datos aunque nunca veas ninguno.</p></div><div class="svc"><b>Pantalla de consentimiento (InMobi Choice)</b><p>Tus decisiones sobre anuncios y datos, tu dirección IP para conocer la región e información básica del dispositivo.</p><p>Motivo: pedir el consentimiento donde la ley lo exige y recordar la respuesta.</p></div>
+<h2>3. Tus opciones</h2>
+<ul><li>En el Espacio Económico Europeo, el Reino Unido y Suiza, solo empezamos a recopilar estadísticas de uso y a mostrar anuncios personalizados si aceptas. Puedes cambiar tu respuesta cuando quieras en Ajustes. Si no aceptas, los anuncios que elijas ver no serán personalizados; los servicios publicitarios siguen recibiendo datos técnicos, como tu dirección IP.</li><li>En los demás países las estadísticas de uso están activadas. Puedes desactivarlas en Ajustes.</li><li>Nunca se muestran anuncios si no tocas para verlos. Se puede jugar sin ellos.</li><li>Puedes eliminar o restablecer tu ID de publicidad en los ajustes de privacidad de Android.</li><li>El recordatorio diario lo crea la app en tu dispositivo. Necesita tu permiso y se puede desactivar.</li></ul>
+<h2>4. Cuando nos escribes</h2>
+<p>Si envías comentarios o avisas de un problema en un reto, recibimos tu dirección de correo y lo que escribes. Solo usamos estos datos para responderte y corregir el problema, y los borramos si lo pides.</p>
+<h2>5. Permisos</h2>
+<p>La app usa internet, el ID de publicidad para los anuncios y, si lo permites, notificaciones. No pide acceso a tu ubicación, contactos, cámara, micrófono, fotos ni archivos.</p>
+<h2>6. Menores</h2>
+<p>Grupix no está dirigido a menores de 13 años y no recogemos sus datos personales a sabiendas. Si crees que un menor nos ha enviado información, escríbenos y la borraremos.</p>
+<h2>7. Conservación y transferencia</h2>
+<p>No tenemos una base de datos de jugadores. Firebase conserva los eventos de uso hasta 14 meses. Los servicios anteriores pueden tratar datos en Estados Unidos y otros países con sus propias garantías. Los datos se envían por HTTPS.</p>
+<h2>8. Tus derechos</h2>
+<p>Según dónde vivas, por ejemplo en virtud del RGPD o de la PDPA de Tailandia, puedes pedir acceso, rectificación o supresión de tus datos, oponerte a su uso o retirar tu consentimiento, y reclamar ante tu autoridad de protección de datos. Escribe a <a href="mailto:dev.pisanu@gmail.com">dev.pisanu@gmail.com</a>. Como no sabemos quién eres, quizá necesitemos detalles para encontrar tus datos.</p>
+<h2>9. Políticas de los servicios</h2>
+<ul><li><a href="https://firebase.google.com/support/privacy">Firebase (Google)</a></li><li><a href="https://policies.google.com/privacy">Google</a></li><li><a href="https://supabase.com/privacy">Supabase</a></li><li><a href="https://www.applovin.com/privacy/">AppLovin</a></li><li><a href="https://www.inmobi.com/privacy-policy">InMobi</a></li><li><a href="https://aps.amazon.com/aps/privacy-policy/">Amazon Publisher Services</a></li></ul>
+<h2>10. Cambios</h2>
+<p>Las nuevas versiones de esta política se publican en esta página con una nueva fecha. Los cambios importantes también se anuncian en la app o en sus notas de versión.</p>
+<footer><p>© 2026 Pisanu. Todos los derechos reservados. · <a href="grupix-terms-es.html">Términos de uso</a></p></footer>
+</main>
+</body>
+</html>

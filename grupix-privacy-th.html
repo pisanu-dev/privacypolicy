@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Grupix — นโยบายความเป็นส่วนตัว</title>
+<style>
+  :root, :root[data-theme="light"] { color-scheme: light; --fg:#2d1b4e; --muted:#5a4778; --bg:#fff5e0; --card:#ffffff; --accent:#5b34d6; --line:#ecd5a6; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --fg:#f2ebff; --muted:#c3b5dc; --bg:#1c1230; --card:#291c44; --accent:#b9a5ff; --line:#453264; } }
+  :root[data-theme="dark"] { color-scheme: dark; --fg:#f2ebff; --muted:#c3b5dc; --bg:#1c1230; --card:#291c44; --accent:#b9a5ff; --line:#453264; }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:24px 16px 64px; background:var(--bg); color:var(--fg); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Thai",sans-serif; }
+  main { max-width:760px; margin:0 auto; }
+  h1 { font-size:1.6rem; line-height:1.25; margin:0 0 4px; } h2 { font-size:1.15rem; margin:32px 0 8px; color:var(--accent); }
+  ul { padding-left:20px; } li { margin:6px 0; } a { color:var(--accent); overflow-wrap:anywhere; }
+  .meta { color:var(--muted); font-size:.9rem; margin:0 0 24px; }
+  .langs { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 24px; }
+  .langs a { padding:9px 14px; border:1px solid var(--line); border-radius:999px; text-decoration:none; font-size:.9rem; }
+  .langs a[aria-current] { background:var(--card); border-color:var(--accent); font-weight:600; }
+  .card { background:var(--card); border-radius:16px; padding:6px 18px; margin:16px 0; }
+  .draft { background:#b3261e; color:#fff; border-radius:12px; padding:10px 16px; margin:0 0 20px; font-weight:600; }
+  .svc { background:var(--card); border-radius:16px; padding:12px 18px; margin:10px 0; } .svc b { display:block; } .svc p { margin:4px 0; }
+  footer { margin-top:48px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:.85rem; }
+</style>
+<script>
+  (function () { var m = location.search.match(/[?&]theme=(light|dark)/); if (m) document.documentElement.setAttribute('data-theme', m[1]); })();
+</script>
+</head>
+<body>
+<main>
+<nav class="langs"><a href="grupix-privacy.html" lang="en">English</a><a href="grupix-privacy-th.html" aria-current="page" lang="th">ไทย</a><a href="grupix-privacy-es.html" lang="es">Español</a><a href="grupix-privacy-fr.html" lang="fr">Français</a></nav>
+<h1>Grupix — นโยบายความเป็นส่วนตัว</h1>
+<p class="meta">มีผลวันที่ 30 ธันวาคม 2569 · ผู้พัฒนา: Pisanu ประเทศไทย · <a href="mailto:dev.pisanu@gmail.com">dev.pisanu@gmail.com</a></p>
+<div class="card"><p><strong>สรุปสั้นๆ:</strong> Grupix ไม่มีบัญชีผู้ใช้ และไม่ขอชื่อ อีเมล หรือตำแหน่งที่ตั้งของคุณ ข้อมูลการเล่นอยู่ในเครื่องของคุณ แอปส่งเหตุการณ์การใช้งานไปที่ Firebase ดาวน์โหลดโจทย์รายวัน และแสดงโฆษณาเฉพาะเมื่อคุณเลือกกดดูเอง ผู้ให้บริการโฆษณาได้รับข้อมูลอุปกรณ์เพื่อเตรียมโฆษณาไว้ให้ ในยุโรปเราจะถามคุณก่อน</p></div>
+
+<h2>1. ข้อมูลที่เก็บในเครื่องของคุณ</h2>
+<p>แอปบันทึกข้อมูลเหล่านี้ในพื้นที่ส่วนตัวของแอป เราไม่ได้รับข้อมูลนี้</p>
+<ul><li>เกมที่เล่น ดาว สตรีค สถิติ และตัวช่วย</li><li>การตั้งค่า ได้แก่ ภาษา เสียง การแจ้งเตือน และตัวเลือกความเป็นส่วนตัว</li><li>โจทย์ที่ดาวน์โหลดไว้แล้ว</li></ul>
+<p>ถ้าคุณเปิดการสำรองข้อมูลไว้ในการตั้งค่า Android ข้อมูลนี้อาจถูกรวมอยู่ในข้อมูลสำรองที่ Google เก็บให้เครื่องของคุณ การถอนการติดตั้งหรือล้างข้อมูลแอปจะลบข้อมูลนี้ออกจากเครื่อง</p>
+<h2>2. ข้อมูลที่ส่งไปยังบริการภายนอก</h2>
+<div class="svc"><b>Firebase Analytics (Google)</b><p>เหตุการณ์การใช้งาน เช่น เริ่มหรือจบโจทย์ ดาวที่ได้ การใช้คำใบ้ และภาษาที่เลือก พร้อมรหัสสุ่มของการติดตั้งนี้ และข้อมูลพื้นฐานของอุปกรณ์ แอป และประเทศ ไม่ส่งคำในโจทย์ที่คุณเล่น และไม่ส่งรหัสโฆษณา</p><p>เหตุผล: เพื่อดูว่าโจทย์ใดง่ายหรือยากเกินไป และผู้เล่นกลับมาเล่นหรือไม่</p></div><div class="svc"><b>การดาวน์โหลดโจทย์ (Supabase)</b><p>หมายเลข IP ของคุณ ข้อมูลทางเทคนิคพื้นฐานของคำขอ ภาษา และวันที่ของโจทย์ ไม่มีข้อมูลเกี่ยวกับตัวคุณหรือเกมที่คุณเล่น</p><p>เหตุผล: เพื่อส่งโจทย์รายวันให้คุณ Supabase เก็บบันทึกทางเทคนิคของคำขอไว้ช่วงสั้นๆ เราใช้เพื่อหาข้อผิดพลาดเท่านั้น ไม่ใช้เพื่อระบุตัวคุณ</p></div><div class="svc"><b>โฆษณา (AppLovin MAX และพันธมิตรโฆษณา เช่น InMobi และ Amazon)</b><p>รหัสโฆษณา หมายเลข IP ตำแหน่งโดยประมาณจาก IP ข้อมูลอุปกรณ์ และสิ่งที่คุณทำกับโฆษณา</p><p>เหตุผล: เพื่อให้คุณเลือกดูโฆษณาแลกตัวช่วย และเพื่อวัดผลโฆษณา แอปเตรียมโฆษณาไว้ขณะเปิดใช้งาน บริการเหล่านี้จึงได้รับข้อมูลนี้แม้คุณไม่เคยกดดูโฆษณา</p></div><div class="svc"><b>หน้าขอความยินยอม (InMobi Choice)</b><p>ตัวเลือกของคุณเรื่องโฆษณาและข้อมูล หมายเลข IP เพื่อดูภูมิภาค และข้อมูลพื้นฐานของอุปกรณ์</p><p>เหตุผล: เพื่อขอความยินยอมในที่ที่กฎหมายกำหนด และจำคำตอบของคุณ</p></div>
+<h2>3. ทางเลือกของคุณ</h2>
+<ul><li>ในเขตเศรษฐกิจยุโรป สหราชอาณาจักร และสวิตเซอร์แลนด์ แอปจะเริ่มเก็บสถิติการใช้งานและแสดงโฆษณาที่ปรับตามบุคคลต่อเมื่อคุณยินยอมเท่านั้น คุณเปลี่ยนคำตอบได้ทุกเมื่อในหน้าตั้งค่า ถ้าไม่ยินยอม โฆษณาที่คุณเลือกดูจะไม่ปรับตามบุคคล แต่ผู้ให้บริการโฆษณายังได้รับข้อมูลทางเทคนิค เช่น หมายเลข IP</li><li>ในประเทศอื่น แอปเก็บสถิติการใช้งานตั้งแต่แรก คุณปิดได้ในหน้าตั้งค่า</li><li>แอปไม่แสดงโฆษณาเว้นแต่คุณกดดูเอง และเล่นเกมได้โดยไม่ต้องดูโฆษณา</li><li>คุณลบหรือรีเซ็ตรหัสโฆษณาได้ในการตั้งค่าความเป็นส่วนตัวของ Android</li><li>การแจ้งเตือนรายวันสร้างโดยแอปในเครื่องของคุณ ต้องได้รับอนุญาตจากคุณก่อน และปิดได้</li></ul>
+<h2>4. เมื่อคุณเขียนถึงเรา</h2>
+<p>เมื่อคุณส่งความคิดเห็นหรือแจ้งปัญหาเกี่ยวกับโจทย์ เราจะได้รับที่อยู่อีเมลและข้อความของคุณ เราใช้เพื่อตอบกลับและแก้ปัญหาเท่านั้น และจะลบเมื่อคุณขอ</p>
+<h2>5. สิทธิ์ที่แอปใช้</h2>
+<p>แอปใช้อินเทอร์เน็ต รหัสโฆษณาสำหรับโฆษณา และการแจ้งเตือนถ้าคุณอนุญาต แอปไม่ขอเข้าถึงตำแหน่ง รายชื่อผู้ติดต่อ กล้อง ไมโครโฟน รูปภาพ หรือไฟล์</p>
+<h2>6. เด็ก</h2>
+<p>Grupix ไม่ได้มุ่งเป้าไปที่เด็กอายุต่ำกว่า 13 ปี และเราจะไม่เก็บข้อมูลส่วนบุคคลหากรู้ว่าเป็นของเด็กกลุ่มนี้ หากคุณเชื่อว่าเด็กได้ส่งข้อมูลให้เรา กรุณาติดต่อเรา แล้วเราจะลบให้</p>
+<h2>7. การเก็บรักษาและการโอนข้อมูล</h2>
+<p>เราไม่มีฐานข้อมูลผู้เล่น Firebase เก็บเหตุการณ์การใช้งานไม่เกิน 14 เดือน บริการข้างต้นอาจประมวลผลข้อมูลในสหรัฐอเมริกาและประเทศอื่นภายใต้มาตรการคุ้มครองของแต่ละบริการ ข้อมูลส่งผ่าน HTTPS</p>
+<h2>8. สิทธิของคุณ</h2>
+<p>ตามกฎหมายของประเทศที่คุณอาศัยอยู่ เช่น PDPA ของไทยหรือ GDPR คุณอาจมีสิทธิขอเข้าถึง แก้ไข หรือลบข้อมูล คัดค้านการใช้ข้อมูล ถอนความยินยอม และร้องเรียนต่อหน่วยงานคุ้มครองข้อมูลส่วนบุคคลได้ เขียนถึงเราที่ <a href="mailto:dev.pisanu@gmail.com">dev.pisanu@gmail.com</a> เนื่องจากเราไม่รู้ว่าคุณคือใคร เราอาจต้องขอรายละเอียดเพื่อหาข้อมูลของคุณ</p>
+<h2>9. นโยบายของผู้ให้บริการ</h2>
+<ul><li><a href="https://firebase.google.com/support/privacy">Firebase (Google)</a></li><li><a href="https://policies.google.com/privacy">Google</a></li><li><a href="https://supabase.com/privacy">Supabase</a></li><li><a href="https://www.applovin.com/privacy/">AppLovin</a></li><li><a href="https://www.inmobi.com/privacy-policy">InMobi</a></li><li><a href="https://aps.amazon.com/aps/privacy-policy/">Amazon Publisher Services</a></li></ul>
+<h2>10. การเปลี่ยนแปลง</h2>
+<p>เราเผยแพร่นโยบายฉบับใหม่บนหน้านี้พร้อมวันที่ใหม่ เราจะแจ้งการเปลี่ยนแปลงสำคัญในแอปหรือในบันทึกการอัปเดตด้วย</p>
+<footer><p>© 2026 Pisanu สงวนลิขสิทธิ์ · <a href="grupix-terms-th.html">ข้อกำหนดการใช้งาน</a></p></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Grupix — Politique de confidentialité</title>
+<style>
+  :root, :root[data-theme="light"] { color-scheme: light; --fg:#2d1b4e; --muted:#5a4778; --bg:#fff5e0; --card:#ffffff; --accent:#5b34d6; --line:#ecd5a6; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --fg:#f2ebff; --muted:#c3b5dc; --bg:#1c1230; --card:#291c44; --accent:#b9a5ff; --line:#453264; } }
+  :root[data-theme="dark"] { color-scheme: dark; --fg:#f2ebff; --muted:#c3b5dc; --bg:#1c1230; --card:#291c44; --accent:#b9a5ff; --line:#453264; }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:24px 16px 64px; background:var(--bg); color:var(--fg); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Thai",sans-serif; }
+  main { max-width:760px; margin:0 auto; }
+  h1 { font-size:1.6rem; line-height:1.25; margin:0 0 4px; } h2 { font-size:1.15rem; margin:32px 0 8px; color:var(--accent); }
+  ul { padding-left:20px; } li { margin:6px 0; } a { color:var(--accent); overflow-wrap:anywhere; }
+  .meta { color:var(--muted); font-size:.9rem; margin:0 0 24px; }
+  .langs { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 24px; }
+  .langs a { padding:9px 14px; border:1px solid var(--line); border-radius:999px; text-decoration:none; font-size:.9rem; }
+  .langs a[aria-current] { background:var(--card); border-color:var(--accent); font-weight:600; }
+  .card { background:var(--card); border-radius:16px; padding:6px 18px; margin:16px 0; }
+  .draft { background:#b3261e; color:#fff; border-radius:12px; padding:10px 16px; margin:0 0 20px; font-weight:600; }
+  .svc { background:var(--card); border-radius:16px; padding:12px 18px; margin:10px 0; } .svc b { display:block; } .svc p { margin:4px 0; }
+  footer { margin-top:48px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:.85rem; }
+</style>
+<script>
+  (function () { var m = location.search.match(/[?&]theme=(light|dark)/); if (m) document.documentElement.setAttribute('data-theme', m[1]); })();
+</script>
+</head>
+<body>
+<main>
+<nav class="langs"><a href="grupix-privacy.html" lang="en">English</a><a href="grupix-privacy-th.html" lang="th">ไทย</a><a href="grupix-privacy-es.html" lang="es">Español</a><a href="grupix-privacy-fr.html" aria-current="page" lang="fr">Français</a></nav>
+<h1>Grupix — Politique de confidentialité</h1>
+<p class="meta">En vigueur depuis le 30 décembre 2026 · Développeur : Pisanu, Thaïlande · <a href="mailto:dev.pisanu@gmail.com">dev.pisanu@gmail.com</a></p>
+<div class="card"><p><strong>En bref :</strong> Grupix n’a pas de comptes et ne demande jamais votre nom, votre adresse e-mail ni votre position. Vos parties restent sur votre appareil. L’application envoie des événements d’utilisation à Firebase, télécharge les défis du jour et n’affiche une publicité que si vous choisissez de la regarder. Ses partenaires publicitaires reçoivent des données de l’appareil pour préparer une publicité. En Europe, nous vous demandons d’abord votre accord.</p></div>
+
+<h2>1. Informations conservées sur votre appareil</h2>
+<p>L’application enregistre ces données dans son espace privé. Nous ne les recevons pas :</p>
+<ul><li>vos parties, étoiles, séries, statistiques et jokers ;</li><li>vos réglages : langues, son, rappel et choix de confidentialité ;</li><li>les défis déjà téléchargés.</li></ul>
+<p>Si la sauvegarde est activée dans les paramètres d’Android, Google peut inclure ces données dans la sauvegarde de votre appareil. Désinstaller l’application ou effacer ses données les supprime de l’appareil.</p>
+<h2>2. Informations envoyées à des services</h2>
+<div class="svc"><b>Firebase Analytics (Google)</b><p>Des événements d’utilisation, comme le début ou la fin d’un défi, les étoiles, les indices et les langues choisies, avec un identifiant aléatoire de cette installation et des informations de base sur l’appareil, l’application et le pays. Ni les mots joués, ni l’identifiant publicitaire.</p><p>Pourquoi : savoir quels défis sont trop faciles ou trop difficiles et si les joueurs reviennent.</p></div><div class="svc"><b>Téléchargement des défis (Supabase)</b><p>Votre adresse IP, des informations techniques de base sur la requête, ainsi que la langue et la date du défi. Rien sur vous ni sur vos parties.</p><p>Pourquoi : fournir les défis du jour. Supabase conserve brièvement des journaux techniques des requêtes. Nous les utilisons uniquement pour trouver des pannes, pas pour vous identifier.</p></div><div class="svc"><b>Publicités (AppLovin MAX et ses partenaires publicitaires, comme InMobi et Amazon)</b><p>Identifiant publicitaire, adresse IP, position approximative qui en est déduite, informations sur l’appareil et vos actions sur une publicité.</p><p>Pourquoi : proposer une publicité à regarder contre un joker et en mesurer les performances. La publicité est préparée pendant que l’application est ouverte : ces services reçoivent donc ces données même si vous n’en regardez jamais.</p></div><div class="svc"><b>Écran de consentement (InMobi Choice)</b><p>Vos choix concernant les publicités et les données, votre adresse IP pour connaître la région et des informations de base sur l’appareil.</p><p>Pourquoi : demander votre accord là où la loi l’exige et retenir la réponse.</p></div>
+<h2>3. Vos choix</h2>
+<ul><li>Dans l’Espace économique européen, au Royaume-Uni et en Suisse, nous ne commençons à recueillir des statistiques d’utilisation et à afficher des publicités personnalisées qu’avec votre accord. Vous pouvez changer d’avis à tout moment dans les Paramètres. En cas de refus, les publicités que vous choisissez de regarder ne sont pas personnalisées ; les services publicitaires reçoivent toutefois des données techniques comme votre adresse IP.</li><li>Ailleurs, les statistiques d’utilisation sont activées. Vous pouvez les désactiver dans les Paramètres.</li><li>Aucune publicité ne s’affiche si vous n’appuyez pas pour la regarder. Vous pouvez jouer sans en regarder.</li><li>Vous pouvez supprimer ou réinitialiser votre identifiant publicitaire dans les paramètres de confidentialité d’Android.</li><li>Le rappel quotidien est créé par l’application sur votre appareil. Il demande votre autorisation et peut être désactivé.</li></ul>
+<h2>4. Quand vous nous écrivez</h2>
+<p>Si vous envoyez un commentaire ou signalez un défi, nous recevons votre adresse e-mail et votre message. Nous les utilisons uniquement pour répondre et corriger le problème, et les supprimons sur demande.</p>
+<h2>5. Autorisations</h2>
+<p>L’application utilise Internet, l’identifiant publicitaire pour les publicités et, si vous l’acceptez, les notifications. Elle ne demande pas l’accès à votre position, à vos contacts, à l’appareil photo, au micro, à vos photos ni à vos fichiers.</p>
+<h2>6. Enfants</h2>
+<p>Grupix ne s’adresse pas aux enfants de moins de 13 ans et nous ne collectons pas sciemment leurs données personnelles. Si vous pensez qu’un enfant nous a envoyé des informations, écrivez-nous et nous les supprimerons.</p>
+<h2>7. Conservation et transfert</h2>
+<p>Nous n’avons pas de base de données de joueurs. Firebase conserve les événements d’utilisation jusqu’à 14 mois. Les services ci-dessus peuvent traiter des données aux États-Unis et dans d’autres pays avec leurs propres garanties. Les données sont transmises en HTTPS.</p>
+<h2>8. Vos droits</h2>
+<p>Selon votre lieu de résidence, par exemple en vertu du RGPD ou de la PDPA thaïlandaise, vous pouvez demander l’accès à vos données, leur rectification ou leur suppression, vous opposer à leur utilisation ou retirer votre accord, et saisir votre autorité de protection des données. Écrivez à <a href="mailto:dev.pisanu@gmail.com">dev.pisanu@gmail.com</a>. Comme nous ne savons pas qui vous êtes, nous pourrons avoir besoin de précisions pour retrouver vos données.</p>
+<h2>9. Politiques des services</h2>
+<ul><li><a href="https://firebase.google.com/support/privacy">Firebase (Google)</a></li><li><a href="https://policies.google.com/privacy">Google</a></li><li><a href="https://supabase.com/privacy">Supabase</a></li><li><a href="https://www.applovin.com/privacy/">AppLovin</a></li><li><a href="https://www.inmobi.com/privacy-policy">InMobi</a></li><li><a href="https://aps.amazon.com/aps/privacy-policy/">Amazon Publisher Services</a></li></ul>
+<h2>10. Modifications</h2>
+<p>Toute nouvelle version de cette politique est publiée sur cette page avec une nouvelle date. Les changements importants sont aussi annoncés dans l’application ou ses notes de version.</p>
+<footer><p>© 2026 Pisanu. Tous droits réservés. · <a href="grupix-terms-fr.html">Conditions d’utilisation</a></p></footer>
+</main>
+</body>
+</html>
