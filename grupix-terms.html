@@ -24,14 +24,15 @@
   footer { margin-top:48px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:.85rem; }
 </style>
 <script>
-  (function () { var m = location.search.match(/[?&]theme=(light|dark)/); if (m) document.documentElement.setAttribute('data-theme', m[1]); })();
+  (function () { var m = location.search.match(/[?&]theme=(light|dark)/); if (!m) return; document.documentElement.setAttribute('data-theme', m[1]);
+    document.addEventListener('DOMContentLoaded', function () { document.querySelectorAll('a[href^="grupix-"]').forEach(function (a) { a.href = a.getAttribute('href') + '?theme=' + m[1]; }); }); })();
 </script>
 </head>
 <body>
 <main>
 <nav class="langs"><a href="grupix-terms.html" aria-current="page" lang="en">English</a><a href="grupix-terms-th.html" lang="th">ไทย</a><a href="grupix-terms-es.html" lang="es">Español</a><a href="grupix-terms-fr.html" lang="fr">Français</a></nav>
 <h1>Grupix — Terms of use</h1>
-<p class="meta">Effective date: 30 December 2026 · Developer: Pisanu, Thailand · <a href="mailto:dev.pisanu@gmail.com">dev.pisanu@gmail.com</a></p>
+<p class="meta">Effective date: 31 December 2026 · Developer: Pisanu, Thailand · <a href="mailto:dev.pisanu@gmail.com">dev.pisanu@gmail.com</a></p>
 <div class="card"><p><strong>In short:</strong> play Grupix for yourself, do not copy its puzzles, and remember that stars and helpers belong to the game and have no money value.</p></div>
 
 <h2>1. Acceptance</h2>
@@ -43,7 +44,7 @@
 <ul><li>copy, publish or sell the puzzles, texts or design of the app;</li><li>download puzzles in bulk or disturb the services of the app;</li><li>take the app apart, except where the law allows it;</li><li>use the app for anything unlawful.</li></ul>
 <p>You are welcome to share your results.</p>
 <h2>4. Puzzles</h2>
-<p>Puzzles group words by meaning and everyday use, and some people may see a word differently. Puzzles may contain mistakes and are not a dictionary or an official source. You can report a problem from the board.</p>
+<p>Puzzles group words by meaning and everyday use, and some people may see a word differently. Puzzles may contain mistakes and are not a dictionary or an official source. To report a problem, tap the flag on the puzzle screen or email us at the address below.</p>
 <h2>5. Stars, streaks and helpers</h2>
 <p>They exist only in the game. They have no money value, cannot be sold, transferred or exchanged for money, and may be lost if you uninstall the app or clear its data. We may change how they are earned and used.</p>
 <h2>6. Ads</h2>

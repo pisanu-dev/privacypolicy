@@ -24,7 +24,8 @@
   footer { margin-top:48px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:.85rem; }
 </style>
 <script>
-  (function () { var m = location.search.match(/[?&]theme=(light|dark)/); if (m) document.documentElement.setAttribute('data-theme', m[1]); })();
+  (function () { var m = location.search.match(/[?&]theme=(light|dark)/); if (!m) return; document.documentElement.setAttribute('data-theme', m[1]);
+    document.addEventListener('DOMContentLoaded', function () { document.querySelectorAll('a[href^="grupix-"]').forEach(function (a) { a.href = a.getAttribute('href') + '?theme=' + m[1]; }); }); })();
 </script>
 </head>
 <body>

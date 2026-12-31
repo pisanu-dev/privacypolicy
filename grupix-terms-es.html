@@ -24,14 +24,15 @@
   footer { margin-top:48px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:.85rem; }
 </style>
 <script>
-  (function () { var m = location.search.match(/[?&]theme=(light|dark)/); if (m) document.documentElement.setAttribute('data-theme', m[1]); })();
+  (function () { var m = location.search.match(/[?&]theme=(light|dark)/); if (!m) return; document.documentElement.setAttribute('data-theme', m[1]);
+    document.addEventListener('DOMContentLoaded', function () { document.querySelectorAll('a[href^="grupix-"]').forEach(function (a) { a.href = a.getAttribute('href') + '?theme=' + m[1]; }); }); })();
 </script>
 </head>
 <body>
 <main>
 <nav class="langs"><a href="grupix-terms.html" lang="en">English</a><a href="grupix-terms-th.html" lang="th">ไทย</a><a href="grupix-terms-es.html" aria-current="page" lang="es">Español</a><a href="grupix-terms-fr.html" lang="fr">Français</a></nav>
 <h1>Grupix — Términos de uso</h1>
-<p class="meta">En vigor desde el 30 de diciembre de 2026 · Desarrollador: Pisanu, Tailandia · <a href="mailto:dev.pisanu@gmail.com">dev.pisanu@gmail.com</a></p>
+<p class="meta">En vigor desde el 31 de diciembre de 2026 · Desarrollador: Pisanu, Tailandia · <a href="mailto:dev.pisanu@gmail.com">dev.pisanu@gmail.com</a></p>
 <div class="card"><p><strong>En resumen:</strong> juega a Grupix para ti, no copies sus retos y recuerda que las estrellas y las ayudas son parte del juego y no tienen valor monetario.</p></div>
 
 <h2>1. Aceptación</h2>
@@ -43,7 +44,7 @@
 <ul><li>copiar, publicar ni vender los retos, los textos o el diseño de la app;</li><li>descargar retos en masa ni perturbar los servicios de la app;</li><li>aplicar ingeniería inversa a la app, salvo donde la ley lo permita;</li><li>usar la app para algo ilegal.</li></ul>
 <p>Puedes compartir tus resultados con total libertad.</p>
 <h2>4. Retos</h2>
-<p>Los retos agrupan palabras por su significado y su uso cotidiano, y algunas personas pueden ver una palabra de otra forma. Los retos pueden contener errores y no son un diccionario ni una fuente oficial. Puedes avisar de un problema desde el tablero.</p>
+<p>Los retos agrupan palabras por su significado y su uso cotidiano, y algunas personas pueden ver una palabra de otra forma. Los retos pueden contener errores y no son un diccionario ni una fuente oficial. Para avisar de un problema, toca la bandera en la pantalla del reto o escríbenos a la dirección de abajo.</p>
 <h2>5. Estrellas, rachas y ayudas</h2>
 <p>Solo existen en el juego. No tienen valor monetario, no se pueden vender, transferir ni cambiar por dinero, y pueden perderse si desinstalas la app o borras sus datos. Podemos cambiar cómo se consiguen y se usan.</p>
 <h2>6. Anuncios</h2>

@@ -24,14 +24,15 @@
   footer { margin-top:48px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:.85rem; }
 </style>
 <script>
-  (function () { var m = location.search.match(/[?&]theme=(light|dark)/); if (m) document.documentElement.setAttribute('data-theme', m[1]); })();
+  (function () { var m = location.search.match(/[?&]theme=(light|dark)/); if (!m) return; document.documentElement.setAttribute('data-theme', m[1]);
+    document.addEventListener('DOMContentLoaded', function () { document.querySelectorAll('a[href^="grupix-"]').forEach(function (a) { a.href = a.getAttribute('href') + '?theme=' + m[1]; }); }); })();
 </script>
 </head>
 <body>
 <main>
 <nav class="langs"><a href="grupix-terms.html" lang="en">English</a><a href="grupix-terms-th.html" lang="th">ไทย</a><a href="grupix-terms-es.html" lang="es">Español</a><a href="grupix-terms-fr.html" aria-current="page" lang="fr">Français</a></nav>
 <h1>Grupix — Conditions d’utilisation</h1>
-<p class="meta">En vigueur depuis le 30 décembre 2026 · Développeur : Pisanu, Thaïlande · <a href="mailto:dev.pisanu@gmail.com">dev.pisanu@gmail.com</a></p>
+<p class="meta">En vigueur depuis le 31 décembre 2026 · Développeur : Pisanu, Thaïlande · <a href="mailto:dev.pisanu@gmail.com">dev.pisanu@gmail.com</a></p>
 <div class="card"><p><strong>En bref :</strong> jouez à Grupix pour vous, ne copiez pas ses défis, et retenez que les étoiles et les jokers font partie du jeu et n’ont aucune valeur monétaire.</p></div>
 
 <h2>1. Acceptation</h2>
@@ -43,7 +44,7 @@
 <ul><li>copier, publier ou vendre les défis, les textes ou le design de l’application ;</li><li>télécharger des défis en masse ni perturber les services de l’application ;</li><li>procéder à l’ingénierie inverse de l’application, sauf là où la loi le permet ;</li><li>utiliser l’application à des fins illégales.</li></ul>
 <p>Vous pouvez partager librement vos résultats.</p>
 <h2>4. Défis</h2>
-<p>Les défis regroupent des mots selon leur sens et leur usage courant, et certains peuvent voir un mot autrement. Les défis peuvent contenir des erreurs et ne sont ni un dictionnaire ni une source officielle. Vous pouvez signaler un problème depuis la grille.</p>
+<p>Les défis regroupent des mots selon leur sens et leur usage courant, et certains peuvent voir un mot autrement. Les défis peuvent contenir des erreurs et ne sont ni un dictionnaire ni une source officielle. Pour signaler un problème, touchez le drapeau sur l’écran du défi ou écrivez-nous à l’adresse ci-dessous.</p>
 <h2>5. Étoiles, séries et jokers</h2>
 <p>Ils n’existent que dans le jeu. Ils n’ont aucune valeur monétaire, ne peuvent être ni vendus, ni transférés, ni échangés contre de l’argent, et peuvent être perdus si vous désinstallez l’application ou effacez ses données. Nous pouvons changer la façon de les gagner et de les utiliser.</p>
 <h2>6. Publicités</h2>
